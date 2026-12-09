@@ -30,7 +30,7 @@ function tb8_makeArray(n){
             tb8_messages[2] = "Thank you for visiting!";
             tb8_rptType = 'infinite';
             tb8_rptNbr = 5;
-            tb8_speed = 100;
+            tb8_speed = 50;
             tb8_delay = 2000;
             var tb8_counter=1;
             var tb8_currMsg=0;
@@ -87,7 +87,11 @@ function addTicker() {
 
     "Ha?          Ha?         Hatdog. *** "+
 
-    "PENOY AKOY PENOY!! *** "+
+    "namamasko po *jingle* *jingle* *** "+
+
+    "Whenever I see boys and girls, I see girls and boys to me. I remembered the child, and the child remembers me. *** "+
+
+    "Ignore nyo lang yung monologue sa una *** "+
 
     "Kung gusto mong lumiwanag ang pasko mo, kumain ka ng christmas light. *** ";
 
@@ -336,10 +340,7 @@ function initVideo() {
         return;
     }
 
-    // Facebook embed links look like:
-    //   https://www.facebook.com/plugins/video.php?href=THE_REAL_VIDEO_LINK&...
-    // so we pull out the "href" part and use it for the button.
-    // (If you already pasted a link into the button's href, we keep yours.)
+    // Facebook embed
     var current = link ? link.getAttribute("href") : "";
     if (link && (!current || current === "#")) {
         var watchUrl = src;

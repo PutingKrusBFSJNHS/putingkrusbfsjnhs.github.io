@@ -7,14 +7,13 @@
     <link rel="stylesheet" href="style.css">
     <link rel="shortcut icon" href="images/deer.gif" type="image/x-icon">
     <script src="script.js"></script>
-</head>
 <body>
-
     <!--Header-->
     <header class="site-header">
         <h1>A Christmas Of Giving</h1>
 
         <!--Top menu: each link matches a section's data-page below-->
+        
         <nav class="site-nav" aria-label="Main menu">
             <a href="#home" data-target="home">Home</a>
             <a href="#gallery" data-target="gallery">Gallery</a>
@@ -24,15 +23,19 @@
     </header>
 
     <!--Main Content Area-->
+    <div class="page-wrapper">
+        <aside class="side-ad side-ad--left" aria-label="Advertisement">
+            <img src="images/ads1.bmp" alt="Fake ad left" width="60" height="300">
+        </aside>
     <main class="content-container">
+        
+     
         
         <!--FB Embed-->
         <section class="video-section" id="home" data-page="home">
             <h2>A Christmas Of Giving</h2>
             <div class="video-wrapper">
-                <iframe src="" 
-                        width="560" height="314" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
-
+<iframe src="https://www.facebook.com/plugins/video.php?height=420&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1642212434614164%2F&show_text=false&width=560&t=0" width="560" height="420" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
                 <!--Shown only when the iframe above has no src yet-->
                 <div class="video-empty" id="videoEmpty" hidden>
                     <p>bidyo coming soon</p>
@@ -60,46 +63,47 @@
             <div class="gallery-grid">
                 <figure class="gallery-item">
                     <button type="button" class="gallery-thumb">
-                        <img src="images/placeholder.jpg" alt="Pixel art of a decorated Christmas tree" loading="lazy">
+                        <img src="images/image1.jpg" alt="housemates practicing the PBB dance" loading="lazy">
                     </button>
-                    <figcaption>[Caption 1]</figcaption>
+                    <figcaption>Housemates practicing the PBB dance</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
                     <button type="button" class="gallery-thumb">
-                        <img src="images/placeholder.jpg" alt="Pixel art of a wrapped gift with a gold ribbon" loading="lazy">
+                        <img src="images/1.jpg" alt="Pixel art of a wrapped gift with a gold ribbon" loading="lazy">
                     </button>
-                    <figcaption>[Caption 2]</figcaption>
+                    <figcaption>selfie with peeps</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
                     <button type="button" class="gallery-thumb">
-                        <img src="images/placeholder.jpg" alt="Pixel art of a snowman in a top hat" loading="lazy">
+                        <img src="images/2.jpg" alt="Pixel art of a snowman in a top hat" loading="lazy">
                     </button>
-                    <figcaption>[Caption 3]</figcaption>
+                    <figcaption>selfie with peeps 2.0</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
                     <button type="button" class="gallery-thumb">
-                        <img src="images/placeholder.jpg" alt="Pixel art of a candy cane" loading="lazy">
+                        <img src="images/3.jpg" alt="Pixel art of a candy cane" loading="lazy">
                     </button>
-                    <figcaption>[Caption 4]</figcaption>
+                    <figcaption>bad shot of my peeps</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
                     <button type="button" class="gallery-thumb">
-                        <img src="images/placeholder.jpg" alt="Pixel art of a red Christmas stocking" loading="lazy">
+                        <img src="images/4.jpg" alt="Pixel art of a red Christmas stocking" loading="lazy">
                     </button>
-                    <figcaption>[Caption 5]</figcaption>
+                    <figcaption>class pic</figcaption>
                 </figure>
 
                 <figure class="gallery-item">
                     <button type="button" class="gallery-thumb">
-                        <img src="images/placeholder.jpg" alt="Pixel art of a Christmas wreath with a red bow" loading="lazy">
+                        <img src="images/5.jpg" alt="Pixel art of a Christmas wreath with a red bow" loading="lazy">
                     </button>
-                    <figcaption>[Caption 6]</figcaption>
+                    <figcaption>selfie with my peeps 2.1</figcaption>
                 </figure>
             </div>
+            
         </section>
 
         <!--MUSIC-->
@@ -123,15 +127,13 @@
 
                 <!--Song list-->
                 <div class="boombox__tracks">
-                    <button type="button" class="pixel-btn track-btn" data-src="music/kampana-ng-simbahan.mp3" data-title="Kampana Ng Simbahan">Kampana Ng Simbahan</button>
-                    <button type="button" class="pixel-btn track-btn" data-src="music/pinoy-ako.mp3" data-title="Pinoy Ako">Orange And Lemons - Pinoy Ako</button>
                     <button type="button" class="pixel-btn track-btn" data-src="music/totoong-tayo.mp3" data-title="Totoong Tayo">Jin DC - Totoong Tayo</button>
                     <button type="button" class="pixel-btn track-btn" data-src="music/snowman.mp3" data-title="Snowman">Sia - Snowman</button>
                     <button type="button" class="pixel-btn track-btn" data-src="music/ako-ang-bagyo.mp3" data-title="Ako ang Bagyo">SHEAN - Ako Ang Bagyo</button>
                     <button type="button" class="pixel-btn track-btn" data-src="music/lover-you-shouldve-come-over.mp3" data-title="Lover, You Should've Come Over">Jeff Buckley - Lover, You Should've Come Over</button>
                     <button type="button" class="pixel-btn track-btn" data-src="music/last-night-on-earth.mp3" data-title="Last Night On Earth">Green Day - Last Night On Earth</button>
                     <button type="button" class="pixel-btn track-btn" data-src="music/champagne-supernova.mp3" data-title="Champagne Supernova">Oasis - Champagne Supernova</button>
-                    <button type="button" class="pixel-btn track-btn" data-src="music/evergreen.mp3" data-title="Evergeen">Omar Apollo - Evergreen</button>
+                    <button type="button" class="pixel-btn track-btn" data-src="music/evergreen.mp3" data-title="Evergreen">Omar Apollo - Evergreen</button>
                 </div>
 
                 <div class="boombox__controls">
@@ -155,14 +157,14 @@
                     <p class="credits-title">A Christmas Of Giving</p>
                     <p class="credits-name">A short film by<br>Grade 10 - Puting Krus</p>
 
-                    <p class="credits-role">Directed and Written by</p>
-                    <p class="credits-name">Dhexam Casupang</p>
-
-                    <p class="credits-role">Cast</p>
-                    <p class="credits-name">[Name]<br>[Name]<br>[Name]<br>[Name]</p>
+                    <p class="credits-role">Directed By</p>
+                    <p class="credits-name">Kyler San Jose</p>
 
                     <p class="credits-role">Cinematography</p>
-                    <p class="credits-name">Czeiana Sta Ana<br>Francesca De Jesus</p>
+                    <p class="credits-name">Czeiana Sta Ana<br>Francesca De Jesus<br>Kyler San Jose</p>
+
+                    <p class="credits-role">Produced By</p>
+                    <p class="credits-name">Ramiel Magdalaga</p>
 
                     <p class="credits-role">Video Editing</p>
                     <p class="credits-name">Kyler San Jose</p>
@@ -171,7 +173,7 @@
                     <p class="credits-name">Simon Cruz</p>
 
                     <p class="credits-role">Music</p>
-                    <p class="credits-name">Pinoy Ako - Orange And Lemons<br>Kampana Ng Simbahan</p>
+                    <p class="credits-name">Brenda Lee - Rockin' Around The Christmas Tree<br>Jose Mari Chan - Christmas In Our Hearts</p>
 
                     <p class="credits-role">Special Thanks to</p>
                     <p class="credits-name">Maam Hazel Rosal<br>BFSJNHS<br>Our families and friends</p>
@@ -183,8 +185,13 @@
 
             <p class="music-note"></p>
         </section>
+        
 
     </main>
+    <aside class="side-ad side-ad--right" aria-label="Advertisement">
+            <img src="images/Untitled.bmp" alt="Fake ad right" width="60" height="300">
+        </aside>
+    </div>
 
     <!--MINI PLAYER na hindi ko alam gawin kaya nagpatulong ako sa ai sorrey-->
     <div class="mini-player" id="miniPlayer" hidden>
@@ -201,6 +208,7 @@
     <!--Footer-->
     <footer class="site-footer">
         <p>&copy; BFSJNHS Grade 10 - Puting Krus S.Y. 2026 - 2027. All Rights Reserved.</p>
+        <sub class="site-subtitle">BUILD 2</sub>
     </footer>
 </body>
 </html>
