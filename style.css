@@ -337,11 +337,12 @@ html {
 .video-wrapper iframe {
     display: block;
     width: 100% !important;
-    max-width: 100%;
+    max-width: 100%;          /* Keeps vertical Reels from becoming overly tall */
+    margin: 0 auto;            /* Centers the video horizontally */
     height: auto !important;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 4 / 3;      /* Matches Facebook Reel dimensions (use 16 / 9 if landscape) */
     background: #000;
-    border: 3px double var(--gold) !important;   /* beats the inline style */
+    border: 3px double var(--gold) !important;
 }
 
 /* ---------- Message note (parchment sticky note) ---------- */
