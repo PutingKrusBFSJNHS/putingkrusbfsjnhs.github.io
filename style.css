@@ -69,6 +69,7 @@
     position: sticky;
     top: 24px;
     margin-top: 28px;
+    z-index: 1;                  /* Sits above base background, below footer */
     flex: none;
     background: var(--crt);
     border: 3px solid var(--snow);
@@ -76,6 +77,7 @@
     outline-offset: 3px;
     box-shadow: 5px 5px 0 var(--crt);
 }
+
 
 .side-ad img {
     display: block;
@@ -99,6 +101,13 @@
 
     .page-wrapper {
         padding: 0 16px;
+    }
+}
+
+@media (max-height: 760px) {
+    .side-ad img {
+        width: 60px;
+        height: 300px;
     }
 }
 :root {
@@ -695,7 +704,10 @@ a:hover {
 /* =========================================================
    FOOTER
    ========================================================= */
+
 .site-footer {
+    position: relative;
+    z-index: 2;                  /* Covers sticky side ads when scrolled over */
     margin-top: auto;
     padding: 16px 12px;
     text-align: center;
